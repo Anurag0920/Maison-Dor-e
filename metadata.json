@@ -1,0 +1,6 @@
+{
+  "name": "Maison Dorée — Artisan Café & Bakery",
+  "description": "An immersive, editorial multi-page web application for Maison Dorée, an artisan café and luxury pâtisserie featuring full menu exploration, heritage story, visual anthology gallery, guest reviews, and visit details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
