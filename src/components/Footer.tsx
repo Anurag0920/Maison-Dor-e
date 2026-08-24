@@ -147,7 +147,13 @@ export const Footer: React.FC<FooterProps> = () => {
 
         {/* Bottom Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#8C7A6B]">
-          <p>© 2026 Maison Dorée Atelier. All Rights Reserved.</p>
+          <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4 text-center sm:text-left">
+            <p>© 2026 Maison Dorée Atelier. All Rights Reserved.</p>
+            <span className="hidden sm:inline text-[#3E2B1E]">•</span>
+            <p className="text-[#A69484] font-medium">
+              Designed by Failed4 with 💛
+            </p>
+          </div>
 
           <div className="flex items-center gap-6">
             <Link to="/story" className="hover:text-[#D4A373] transition-colors">Our Craft</Link>

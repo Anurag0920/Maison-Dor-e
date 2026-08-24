@@ -2,6 +2,8 @@
 
 An immersive, editorial multi-page web application celebrating the art of slow-fermented French viennoiserie, fine pâtisserie, and single-estate specialty coffee.
 
+🔗 **Live Demo:** [https://masondoree.netlify.app](https://masondoree.netlify.app)
+
 ---
 
 ## ⚜️ Overview
