@@ -18,7 +18,6 @@ import { VisitPage } from './pages/VisitPage';
 import { ProductModal } from './components/ProductModal';
 import { FullMenuModal } from './components/FullMenuModal';
 import { GalleryLightbox } from './components/GalleryLightbox';
-import { AmbientAudioPlayer } from './components/AmbientAudioPlayer';
 
 import { Product } from './types';
 import { GALLERY_ITEMS } from './data/mockData';
@@ -166,9 +165,6 @@ function AppContent() {
         onClose={() => setLightboxIndex(null)}
         onSelectIndex={(idx) => setLightboxIndex(idx)}
       />
-
-      {/* Cozy Ambient Sound Generator */}
-      <AmbientAudioPlayer />
     </div>
   );
 }

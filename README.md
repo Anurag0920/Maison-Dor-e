@@ -38,9 +38,9 @@ An immersive, editorial multi-page web application celebrating the art of slow-f
 ### 5. Heritage & Terroir Sourcing
 - Editorial breakdown of the atelier's foundational pillars: 84% Normandy AOP churned butter, 72-hour wild yeast fermentation, stone-ground organic grains, and micro-lot coffee estates.
 
-### 6. Sensory Atmosphere Explorer & Ambient Audio
+### 6. Sensory Atmosphere Explorer
 - Multi-sensory explorer detailing the lighting temperature (2700K diffusion), roasting aromas, acoustic jazz vinyl, and interior textures.
-- Ambient café audio player with subtle soundscape integration.
+- Dynamic seasonal atmosphere evolution (Festive, Summer, Atelier Classic).
 
 ### 7. Guest Reviews & Atelier Visit Planner
 - Guest testimonials categorized by culinary connoisseurs, breakfast regulars, and coffee sommeliers.
@@ -94,7 +94,6 @@ An immersive, editorial multi-page web application celebrating the art of slow-f
 │       ├── ProductModal.tsx  # Detailed recipe & tasting note modal
 │       ├── FullMenuModal.tsx # Quick-access menu overlay
 │       ├── GalleryLightbox.tsx # Fullscreen image lightbox modal
-│       ├── AmbientAudioPlayer.tsx # Café soundscape player
 │       ├── Breadcrumbs.tsx   # Contextual breadcrumb navigation
 │       ├── Footer.tsx        # Atelier footer & newsletter subscription
 │       └── ...
